@@ -5,8 +5,8 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# Model setup — using llama-3.3-70b-versatile, a well-supported Groq model
-llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0)
+# Model setup — openai/gpt-oss-120b (confirmed available on this Groq account)
+llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0)
 
 
 # writer chain

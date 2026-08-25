@@ -1,6 +1,6 @@
-﻿# Multi-Agent Research System
+# Multi-Agent Research System
 
-A production-ready AI research assistant that autonomously searches the web, reads sources, writes a structured report, and self-critiques to improve quality — all powered by **Groq (llama-3.3-70b-versatile)** and **Tavily Search**.
+A production-ready AI research assistant that autonomously searches the web, reads sources, writes a structured report, and self-critiques to improve quality � all powered by **Groq (openai/gpt-oss-120b)** and **Tavily Search**.
 
 ---
 
@@ -34,11 +34,11 @@ Report
 
 ## Features
 
-- **Deterministic pipeline** — search and scrape always run (no LLM decides whether to call tools)
-- **Critic-revision loop** — report is scored and revised up to `MAX_REVISIONS` times
-- **Three interfaces** — CLI, Streamlit UI, FastAPI REST API
-- **Grounded citations** — writer is instructed to only cite URLs present in the scraped research
-- **Windows-safe** — UTF-8 output encoding handled automatically
+- **Deterministic pipeline** � search and scrape always run (no LLM decides whether to call tools)
+- **Critic-revision loop** � report is scored and revised up to `MAX_REVISIONS` times
+- **Three interfaces** � CLI, Streamlit UI, FastAPI REST API
+- **Grounded citations** � writer is instructed to only cite URLs present in the scraped research
+- **Windows-safe** � UTF-8 output encoding handled automatically
 
 ---
 
@@ -148,14 +148,14 @@ Edit these constants in `main.py`:
 
 ```
 .
-├── main.py           # Core pipeline logic + CLI entry point
-├── agents.py         # LLM chains (writer + critic)
-├── tools.py          # Search (Tavily) + scrape (requests/BS4) tools
-├── app.py            # Streamlit UI
-├── api.py            # FastAPI REST backend
-├── requirements.txt  # Python dependencies
-├── .env.example      # Environment variable template
-└── README.md
++-- main.py           # Core pipeline logic + CLI entry point
++-- agents.py         # LLM chains (writer + critic)
++-- tools.py          # Search (Tavily) + scrape (requests/BS4) tools
++-- app.py            # Streamlit UI
++-- api.py            # FastAPI REST backend
++-- requirements.txt  # Python dependencies
++-- .env.example      # Environment variable template
++-- README.md
 ```
 
 ---
